@@ -3,9 +3,9 @@
  "apps": [
   {
    "name": "Stock calculator",
-   "status": "building",
-   "note": "first build in progress",
-   "updated_at": "2026-12-04T08:37:05Z"
+   "status": "testing",
+   "note": "built and tested, publishing next",
+   "updated_at": "2026-12-04T09:53:07Z"
   }
  ]
 }
