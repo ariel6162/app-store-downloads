@@ -81,6 +81,19 @@
    "asset_key": "telecine-android-downloads/830635803/45085505"
   },
   {
+   "id": "il.kitov.stockcalc",
+   "name": "מחשבון מניות",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/stockcalc-downloads/releases/download/v1.0.0/StockCalc-1.0.0.apk",
+   "sha256": "6d2a8ac8897d166840c7968f7c9b65520f45367fba23abd73b95892dab5188c9",
+   "size": 86598,
+   "repo": "ariel6162/stockcalc-downloads",
+   "release_url": "https://github.com/ariel6162/stockcalc-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-04T09:57:12Z",
+   "asset_key": "stockcalc-downloads/831523110/86598"
+  },
+  {
    "id": "com.netpulse.analyzer",
    "name": "נטפולס",
    "version_code": 2,
