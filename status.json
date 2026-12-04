@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "apps": [
+  {
+   "name": "Stock calculator",
+   "status": "building",
+   "note": "in progress",
+   "updated_at": "2026-12-04T08:32:32Z"
+  }
+ ]
+}
