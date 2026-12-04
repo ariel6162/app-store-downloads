@@ -1,0 +1,7 @@
+{
+  "owner": "ariel6162",
+  "_comment": "Any public repo of this owner named <something>-downloads is picked up automatically. List other repos that publish APK releases in extra_repos. names: optional display-name overrides by package id. hidden: package ids to leave out.",
+  "extra_repos": ["apk-releases"],
+  "names": {"il.ariel.agc": "Antigravity Controller"},
+  "hidden": []
+}
