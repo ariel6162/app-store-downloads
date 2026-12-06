@@ -109,15 +109,15 @@
   {
    "id": "com.nakitube.android",
    "name": "נקיטיוב",
-   "version_code": 2,
-   "version_name": "1.0.1",
-   "apk_url": "https://github.com/ariel6162/nakitu-downloads/releases/download/v1.0.1/NakiTube-1.0.1.apk",
-   "sha256": "9629d935ae258a3b37ba34e00c7ff3f795d3e75ac3b4f9e574ad569c3e004ca5",
-   "size": 16899945,
+   "version_code": 4,
+   "version_name": "1.0.3",
+   "apk_url": "https://github.com/ariel6162/nakitu-downloads/releases/download/v1.0.3/NakiTube-1.0.3.apk",
+   "sha256": "7b6954db41ceb170f8a9712a38c16c751a1f1b47ba6d8d0f3be6519ee140786c",
+   "size": 16861226,
    "repo": "ariel6162/nakitu-downloads",
-   "release_url": "https://github.com/ariel6162/nakitu-downloads/releases/tag/v1.0.1",
-   "published_at": "2026-12-04T08:30:49Z",
-   "asset_key": "nakitu-downloads/831215658/16899945"
+   "release_url": "https://github.com/ariel6162/nakitu-downloads/releases/tag/v1.0.3",
+   "published_at": "2026-12-06T19:04:30Z",
+   "asset_key": "nakitu-downloads/842305970/16861226"
   },
   {
    "id": "com.soundstudio.android",
