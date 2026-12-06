@@ -44,15 +44,15 @@
   {
    "id": "com.empiresofages.rts",
    "name": "אימפריות הדורות",
-   "version_code": 3,
-   "version_name": "2.0.1",
-   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v2.0.1/empires-of-ages-v2.0.1.apk",
-   "sha256": "bcad787e0cdb46d37d1bb0b53681a15f276af8837b26f542ed8ab144aa758ef2",
-   "size": 3672356,
+   "version_code": 4,
+   "version_name": "2.1.0",
+   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v2.1.0/empires-of-ages-v2.1.0.apk",
+   "sha256": "866ee102b1f753e750a53b3a300c787d5ac8a44ba88db22c38a181ccd38f8106",
+   "size": 3672616,
    "repo": "ariel6162/empires-of-ages-downloads",
-   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v2.0.1",
-   "published_at": "2026-12-04T05:29:41Z",
-   "asset_key": "empires-of-ages-downloads/830636179/3672356"
+   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v2.1.0",
+   "published_at": "2026-12-06T21:39:47Z",
+   "asset_key": "empires-of-ages-downloads/842665032/3672616"
   },
   {
    "id": "com.akordim.app.debug",
