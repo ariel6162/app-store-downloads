@@ -94,6 +94,19 @@
    "asset_key": "stockcalc-downloads/831523110/86598"
   },
   {
+   "id": "il.ariel.leadcatcher",
+   "name": "מנהל לידים",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.0.0/LeadCatcher-1.0.0.apk",
+   "sha256": "f8477342b61821fefb69f5bf1ac9756b50fe104eb46d96aeef90b7e02408b84c",
+   "size": 2161941,
+   "repo": "ariel6162/lead-catcher-downloads",
+   "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-07T22:46:14Z",
+   "asset_key": "lead-catcher-downloads/847699849/2161941"
+  },
+  {
    "id": "com.netpulse.analyzer",
    "name": "נטפולס",
    "version_code": 2,
