@@ -5,15 +5,15 @@
   {
    "id": "il.ariel.agc",
    "name": "Antigravity Controller",
-   "version_code": 9,
-   "version_name": "1.4.1",
-   "apk_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/download/v1.4.1/AntigravityController-1.4.1.apk",
-   "sha256": "c1444d7952704895a08d5148b0bd497763e5cc2b55e856f9ea91056eba14acab",
+   "version_code": 10,
+   "version_name": "1.4.2",
+   "apk_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/download/v1.4.2/AntigravityController-1.4.2.apk",
+   "sha256": "002c3d771b83fd209a6cf95afd9e3339516ac38438f8dfd539270228b28cd93a",
    "size": 37363,
    "repo": "ariel6162/antigravity-controller-downloads",
-   "release_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/tag/v1.4.1",
-   "published_at": "2026-12-08T07:01:42Z",
-   "asset_key": "antigravity-controller-downloads/849204715/37363"
+   "release_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/tag/v1.4.2",
+   "published_at": "2026-12-08T08:30:50Z",
+   "asset_key": "antigravity-controller-downloads/849519407/37363"
   },
   {
    "id": "com.ariel.mystore",
@@ -118,6 +118,19 @@
    "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.4.0",
    "published_at": "2026-12-08T04:54:39Z",
    "asset_key": "lead-catcher-downloads/848803689/2187097"
+  },
+  {
+   "id": "com.leadmanager.app",
+   "name": "מנהל לידים",
+   "version_code": 7,
+   "version_name": "1.4.0",
+   "apk_url": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.4.0/1-lead-manager-v1.4.0.apk",
+   "sha256": "89ee3cfd964efc7dee271dba2789dd1cec242cc86302206ee374d46574b329d4",
+   "size": 14760581,
+   "repo": "ariel6162/lead-manager-downloads",
+   "release_url": "https://github.com/ariel6162/lead-manager-downloads/releases/tag/v1.4.0",
+   "published_at": "2026-12-08T17:14:21Z",
+   "asset_key": "lead-manager-downloads/851450727/14760581"
   },
   {
    "id": "com.netpulse.analyzer",
