@@ -5,15 +5,15 @@
   {
    "id": "il.ariel.agc",
    "name": "Antigravity Controller",
-   "version_code": 6,
-   "version_name": "1.2.0",
-   "apk_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/download/v1.2.0/AntigravityController-1.2.0.apk",
-   "sha256": "77e93bc0b0d53ff12fc6ddf0a243b916a97aa5c783b9ad80171e8eba9068997d",
-   "size": 717299,
+   "version_code": 9,
+   "version_name": "1.4.1",
+   "apk_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/download/v1.4.1/AntigravityController-1.4.1.apk",
+   "sha256": "c1444d7952704895a08d5148b0bd497763e5cc2b55e856f9ea91056eba14acab",
+   "size": 37363,
    "repo": "ariel6162/antigravity-controller-downloads",
-   "release_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/tag/v1.2.0",
-   "published_at": "2026-12-03T20:11:56Z",
-   "asset_key": "antigravity-controller-downloads/828847044/717299"
+   "release_url": "https://github.com/ariel6162/antigravity-controller-downloads/releases/tag/v1.4.1",
+   "published_at": "2026-12-08T07:01:42Z",
+   "asset_key": "antigravity-controller-downloads/849204715/37363"
   },
   {
    "id": "com.ariel.mystore",
@@ -81,6 +81,19 @@
    "asset_key": "telecine-android-downloads/830635803/45085505"
   },
   {
+   "id": "il.ariel.leadcatcher.listener",
+   "name": "מאזין וואטסאפ (מנהל לידים)",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.4.0/LeadCatcherListener-1.0.0.apk",
+   "sha256": "4fc5a11757515e1e9e0cae0947f9c5a3b9cdf69e4c1d045941d0b89181f385f8",
+   "size": 2015273,
+   "repo": "ariel6162/lead-catcher-downloads",
+   "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.4.0",
+   "published_at": "2026-12-08T04:54:39Z",
+   "asset_key": "lead-catcher-downloads/848804391/2015273"
+  },
+  {
    "id": "il.kitov.stockcalc",
    "name": "מחשבון מניות",
    "version_code": 1,
@@ -96,15 +109,15 @@
   {
    "id": "il.ariel.leadcatcher",
    "name": "מנהל לידים",
-   "version_code": 1,
-   "version_name": "1.0.0",
-   "apk_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.0.0/LeadCatcher-1.0.0.apk",
-   "sha256": "f8477342b61821fefb69f5bf1ac9756b50fe104eb46d96aeef90b7e02408b84c",
-   "size": 2161941,
+   "version_code": 5,
+   "version_name": "1.4.0",
+   "apk_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.4.0/LeadCatcher-1.4.0.apk",
+   "sha256": "c81c4c22e916cf17134bd8da904a7682d714b63132c8adeff0a38b6687c421ee",
+   "size": 2187097,
    "repo": "ariel6162/lead-catcher-downloads",
-   "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.0.0",
-   "published_at": "2026-12-07T22:46:14Z",
-   "asset_key": "lead-catcher-downloads/847699849/2161941"
+   "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.4.0",
+   "published_at": "2026-12-08T04:54:39Z",
+   "asset_key": "lead-catcher-downloads/848803689/2187097"
   },
   {
    "id": "com.netpulse.analyzer",
