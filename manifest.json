@@ -16,6 +16,19 @@
    "asset_key": "antigravity-controller-downloads/849519407/37363"
   },
   {
+   "id": "com.ezralink.app",
+   "name": "EzraLink",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/ezralink-android-downloads/releases/download/v1.0.0/1-ezralink-v1.0.0.apk",
+   "sha256": "0b34db384f56eeea69e014086b539333a715eba88769351563ba980418bc6de5",
+   "size": 23470477,
+   "repo": "ariel6162/ezralink-android-downloads",
+   "release_url": "https://github.com/ariel6162/ezralink-android-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-09T10:09:26Z",
+   "asset_key": "ezralink-android-downloads/854798693/23470477"
+  },
+  {
    "id": "com.ariel.mystore",
    "name": "My Store",
    "version_code": 2,
@@ -27,6 +40,19 @@
    "release_url": "https://github.com/ariel6162/app-store-downloads/releases/tag/v1.1.0",
    "published_at": "2026-12-04T08:36:50Z",
    "asset_key": "app-store-downloads/831237219/25084"
+  },
+  {
+   "id": "com.podfind.app",
+   "name": "PodFind",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/podfind-downloads/releases/download/v1.0.0/1-podfind-v1.0.0.apk",
+   "sha256": "bf49eb9fbdff72cc6b550f3228844b61a8bcb1931eb529867d7cdeabd7487994",
+   "size": 14388344,
+   "repo": "ariel6162/podfind-downloads",
+   "release_url": "https://github.com/ariel6162/podfind-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-09T10:01:36Z",
+   "asset_key": "podfind-downloads/854774560/14388344"
   },
   {
    "id": "com.studiomic.app",
@@ -82,7 +108,7 @@
   },
   {
    "id": "il.ariel.leadcatcher.listener",
-   "name": "מאזין וואטסאפ (מנהל לידים)",
+   "name": "מאזין וואטסאפ (ישן)",
    "version_code": 1,
    "version_name": "1.0.0",
    "apk_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.4.0/LeadCatcherListener-1.0.0.apk",
@@ -107,19 +133,6 @@
    "asset_key": "stockcalc-downloads/831523110/86598"
   },
   {
-   "id": "il.ariel.leadcatcher",
-   "name": "מנהל לידים",
-   "version_code": 5,
-   "version_name": "1.4.0",
-   "apk_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.4.0/LeadCatcher-1.4.0.apk",
-   "sha256": "c81c4c22e916cf17134bd8da904a7682d714b63132c8adeff0a38b6687c421ee",
-   "size": 2187097,
-   "repo": "ariel6162/lead-catcher-downloads",
-   "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.4.0",
-   "published_at": "2026-12-08T04:54:39Z",
-   "asset_key": "lead-catcher-downloads/848803689/2187097"
-  },
-  {
    "id": "com.leadmanager.app",
    "name": "מנהל לידים",
    "version_code": 7,
@@ -131,6 +144,19 @@
    "release_url": "https://github.com/ariel6162/lead-manager-downloads/releases/tag/v1.4.0",
    "published_at": "2026-12-08T17:14:21Z",
    "asset_key": "lead-manager-downloads/851450727/14760581"
+  },
+  {
+   "id": "il.ariel.leadcatcher",
+   "name": "מנהל לידים (ישן)",
+   "version_code": 5,
+   "version_name": "1.4.0",
+   "apk_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.4.0/LeadCatcher-1.4.0.apk",
+   "sha256": "c81c4c22e916cf17134bd8da904a7682d714b63132c8adeff0a38b6687c421ee",
+   "size": 2187097,
+   "repo": "ariel6162/lead-catcher-downloads",
+   "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.4.0",
+   "published_at": "2026-12-08T04:54:39Z",
+   "asset_key": "lead-catcher-downloads/848803689/2187097"
   },
   {
    "id": "com.netpulse.analyzer",
