@@ -42,6 +42,19 @@
    "asset_key": "app-store-downloads/831237219/25084"
   },
   {
+   "id": "com.mytube.android",
+   "name": "MyTube",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/mytube-downloads/releases/download/v1.0.0/1-MyTube-1.0.0.apk",
+   "sha256": "0be317cff3eb91a4eb3e4fb345361d455c1361ff4c2f4c469e47c49f16e784ff",
+   "size": 16926402,
+   "repo": "ariel6162/mytube-downloads",
+   "release_url": "https://github.com/ariel6162/mytube-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-09T19:18:40Z",
+   "asset_key": "mytube-downloads/856858911/16926402"
+  },
+  {
    "id": "com.podfind.app",
    "name": "PodFind",
    "version_code": 1,
@@ -53,6 +66,19 @@
    "release_url": "https://github.com/ariel6162/podfind-downloads/releases/tag/v1.0.0",
    "published_at": "2026-12-09T10:01:36Z",
    "asset_key": "podfind-downloads/854774560/14388344"
+  },
+  {
+   "id": "com.sulam.app",
+   "name": "Sulam",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/sulam-downloads/releases/download/v1.0.0/1-sulam-v1.0.0.apk",
+   "sha256": "915d3934bc5fe0818d41ca822e9624b7d7424959b85d238f1a412971df8dad8c",
+   "size": 12737241,
+   "repo": "ariel6162/sulam-downloads",
+   "release_url": "https://github.com/ariel6162/sulam-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-09T17:08:49Z",
+   "asset_key": "sulam-downloads/856376590/12737241"
   },
   {
    "id": "com.studiomic.app",
@@ -174,15 +200,15 @@
   {
    "id": "com.nakitube.android",
    "name": "נקיטיוב",
-   "version_code": 4,
-   "version_name": "1.0.3",
-   "apk_url": "https://github.com/ariel6162/nakitu-downloads/releases/download/v1.0.3/NakiTube-1.0.3.apk",
-   "sha256": "7b6954db41ceb170f8a9712a38c16c751a1f1b47ba6d8d0f3be6519ee140786c",
-   "size": 16861226,
+   "version_code": 6,
+   "version_name": "1.1.1",
+   "apk_url": "https://github.com/ariel6162/nakitu-downloads/releases/download/v1.1.1/3-NakiTube-1.1.1.apk",
+   "sha256": "200e550f8a93ecb3e0e319328798550c72f9d42a1ddd3cf78f129dc8081b6e6c",
+   "size": 16911526,
    "repo": "ariel6162/nakitu-downloads",
-   "release_url": "https://github.com/ariel6162/nakitu-downloads/releases/tag/v1.0.3",
-   "published_at": "2026-12-06T19:04:30Z",
-   "asset_key": "nakitu-downloads/842305970/16861226"
+   "release_url": "https://github.com/ariel6162/nakitu-downloads/releases/tag/v1.1.1",
+   "published_at": "2026-12-09T19:28:15Z",
+   "asset_key": "nakitu-downloads/856896379/16911526"
   },
   {
    "id": "com.soundstudio.android",
@@ -222,6 +248,19 @@
    "release_url": "https://github.com/ariel6162/apk-releases/releases/tag/letters-path-v1.6.1",
    "published_at": "2026-11-27T09:24:57Z",
    "asset_key": "apk-releases/799819301/10361144"
+  },
+  {
+   "id": "com.reversesinging.app",
+   "name": "שירה הפוכה",
+   "version_code": 2,
+   "version_name": "1.1.0",
+   "apk_url": "https://github.com/ariel6162/reverse-singing-android-downloads/releases/download/v1.1.0/1-reverse-singing-v1.1.0.apk",
+   "sha256": "376c03ffe01c6591ed014e24838efbf9b4a8ba3e7a559de254606a22f82e2f9a",
+   "size": 10826671,
+   "repo": "ariel6162/reverse-singing-android-downloads",
+   "release_url": "https://github.com/ariel6162/reverse-singing-android-downloads/releases/tag/v1.1.0",
+   "published_at": "2026-12-09T17:30:21Z",
+   "asset_key": "reverse-singing-android-downloads/856457475/10826671"
   },
   {
    "id": "com.reversesinging.app.debug",
