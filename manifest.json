@@ -278,15 +278,15 @@
   {
    "id": "il.ariel.letters",
    "name": "שביל האותיות",
-   "version_code": 17,
-   "version_name": "1.6.1",
-   "apk_url": "https://github.com/ariel6162/apk-releases/releases/download/letters-path-v1.6.1/LettersPath-v1.6.1-update.apk",
-   "sha256": "e6d7698bda58b35f8656976b1e82c3b3782224fc53f57eab8181527fbe1cf0e9",
-   "size": 10361144,
+   "version_code": 18,
+   "version_name": "1.7.0",
+   "apk_url": "https://github.com/ariel6162/apk-releases/releases/download/letters-path-v1.7.0/1-LettersPath-v1.7.0-update.apk",
+   "sha256": "1593a357556cadaa1bac92ee82ade72fc88ff461c1e1e3f12f616693559a475a",
+   "size": 13088631,
    "repo": "ariel6162/apk-releases",
-   "release_url": "https://github.com/ariel6162/apk-releases/releases/tag/letters-path-v1.6.1",
-   "published_at": "2026-11-27T09:24:57Z",
-   "asset_key": "apk-releases/799819301/10361144"
+   "release_url": "https://github.com/ariel6162/apk-releases/releases/tag/letters-path-v1.7.0",
+   "published_at": "2026-12-13T11:19:39Z",
+   "asset_key": "apk-releases/874293321/13088631"
   },
   {
    "id": "com.reversesinging.app",
