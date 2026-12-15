@@ -185,6 +185,19 @@
    "asset_key": "stockcalc-downloads/831523110/86598"
   },
   {
+   "id": "com.vocalmix.app",
+   "name": "מיקס שירה",
+   "version_code": 2,
+   "version_name": "1.0.1",
+   "apk_url": "https://github.com/ariel6162/vocalmix-downloads/releases/download/v1.0.1/1-VocalMix-1.0.1.apk",
+   "sha256": "534185cd8681b2b0ba601d626f10e5fd000023f3c5ff9a8a433069785136c2f9",
+   "size": 22593939,
+   "repo": "ariel6162/vocalmix-downloads",
+   "release_url": "https://github.com/ariel6162/vocalmix-downloads/releases/tag/v1.0.1",
+   "published_at": "2026-12-15T19:22:39Z",
+   "asset_key": "vocalmix-downloads/886743086/22593939"
+  },
+  {
    "id": "com.leadmanager.app",
    "name": "מנהל לידים",
    "version_code": 7,
