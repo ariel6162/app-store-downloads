@@ -237,6 +237,19 @@
    "asset_key": "lead-catcher-downloads/848803689/2187097"
   },
   {
+   "id": "il.co.masa.dos",
+   "name": "מסע אל העבר",
+   "version_code": 5,
+   "version_name": "1.1.2",
+   "apk_url": "https://github.com/ariel6162/masa-dos-downloads/releases/download/v1.1.2/MasaDOS-1.1.2-Preview.apk",
+   "sha256": "fd88bc402cd9d5a248b956ee16b1b6a18f9ddc5462fb52451c4dd9612ed6e13c",
+   "size": 13768923,
+   "repo": "ariel6162/masa-dos-downloads",
+   "release_url": "https://github.com/ariel6162/masa-dos-downloads/releases/tag/v1.1.2",
+   "published_at": "2026-12-21T17:56:42Z",
+   "asset_key": "masa-dos-downloads/917153656/13768923"
+  },
+  {
    "id": "com.netpulse.analyzer",
    "name": "נטפולס",
    "version_code": 2,
