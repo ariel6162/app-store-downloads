@@ -55,6 +55,19 @@
    "asset_key": "mytube-downloads/856858911/16926402"
   },
   {
+   "id": "com.outfitfinder.app",
+   "name": "Outfit Finder",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/outfit-finder-downloads/releases/download/v1.0.0/Outfit-Finder-v1.0.0.apk",
+   "sha256": "d92c7be79b3f09eeff5fe632622d9cee0b76b85139ec26400bb5e6b994a93b40",
+   "size": 12163616,
+   "repo": "ariel6162/outfit-finder-downloads",
+   "release_url": "https://github.com/ariel6162/outfit-finder-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-23T12:35:05Z",
+   "asset_key": "outfit-finder-downloads/927939601/12163616"
+  },
+  {
    "id": "com.podfind.app",
    "name": "PodFind",
    "version_code": 1,
