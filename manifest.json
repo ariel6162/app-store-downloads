@@ -328,6 +328,19 @@
    "asset_key": "retake-downloads/871770377/17258483"
   },
   {
+   "id": "com.rashilive.app",
+   "name": "רש״י חי",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.0.0/RashiLive-v1.0.0.apk",
+   "sha256": "64267e197ec045b8c80b9ad4064fd4ad17e5ca66101128a923c372134d907ade",
+   "size": 10958097,
+   "repo": "ariel6162/rashi-live-downloads",
+   "release_url": "https://github.com/ariel6162/rashi-live-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-23T05:44:48Z",
+   "asset_key": "rashi-live-downloads/926052944/10958097"
+  },
+  {
    "id": "il.ariel.letters",
    "name": "שביל האותיות",
    "version_code": 21,
