@@ -185,6 +185,19 @@
    "asset_key": "akordim-android-downloads/830633979/19001970"
   },
   {
+   "id": "com.ariel.musestore",
+   "name": "החנות שלי",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/v1.0.0/muse-store-v1.0.0.apk",
+   "sha256": "a095ab2622ecde6dbd07f9e260e44c3e0bf197f0a08cf1baa70194d1f6c45f73",
+   "size": 49989,
+   "repo": "ariel6162/muse-store-downloads",
+   "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-25T08:08:16Z",
+   "asset_key": "muse-store-downloads/939394590/49989"
+  },
+  {
    "id": "com.frontline1944.rts",
    "name": "חזית 1944",
    "version_code": 1,
