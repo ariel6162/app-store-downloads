@@ -94,6 +94,19 @@
    "asset_key": "retroplay-downloads/881448697/37358"
   },
   {
+   "id": "com.ariel.skyislands",
+   "name": "Sky Islands",
+   "version_code": 5,
+   "version_name": "2.0.0",
+   "apk_url": "https://github.com/ariel6162/sky-islands-downloads/releases/download/v2.0.0/sky-islands-v2.0.0.apk",
+   "sha256": "eb6f00498b70869e9d63ba5864929b4e60ba0e4cd2e2a874c8a0a2eb1d3e38a8",
+   "size": 123381,
+   "repo": "ariel6162/sky-islands-downloads",
+   "release_url": "https://github.com/ariel6162/sky-islands-downloads/releases/tag/v2.0.0",
+   "published_at": "2026-12-25T07:55:47Z",
+   "asset_key": "sky-islands-downloads/939341791/123381"
+  },
+  {
    "id": "com.strumkit.app",
    "name": "StrumKit",
    "version_code": 1,
