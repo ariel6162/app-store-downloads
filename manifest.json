@@ -96,15 +96,15 @@
   {
    "id": "com.ariel.skyislands",
    "name": "Sky Islands",
-   "version_code": 5,
-   "version_name": "2.0.0",
-   "apk_url": "https://github.com/ariel6162/sky-islands-downloads/releases/download/v2.0.0/sky-islands-v2.0.0.apk",
-   "sha256": "eb6f00498b70869e9d63ba5864929b4e60ba0e4cd2e2a874c8a0a2eb1d3e38a8",
-   "size": 123381,
+   "version_code": 6,
+   "version_name": "2.0.1",
+   "apk_url": "https://github.com/ariel6162/sky-islands-downloads/releases/download/v2.0.1/sky-islands-v2.0.1.apk",
+   "sha256": "7f579cfa6b2207e20bfbda882cda2b5fbb0d4c95aaa57119a15a2c84d94d01f7",
+   "size": 127477,
    "repo": "ariel6162/sky-islands-downloads",
-   "release_url": "https://github.com/ariel6162/sky-islands-downloads/releases/tag/v2.0.0",
-   "published_at": "2026-12-25T07:55:47Z",
-   "asset_key": "sky-islands-downloads/939341791/123381"
+   "release_url": "https://github.com/ariel6162/sky-islands-downloads/releases/tag/v2.0.1",
+   "published_at": "2026-12-25T08:01:28Z",
+   "asset_key": "sky-islands-downloads/939365824/127477"
   },
   {
    "id": "com.strumkit.app",
