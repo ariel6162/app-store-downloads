@@ -291,15 +291,15 @@
   {
    "id": "com.leadmanager.app",
    "name": "מנהל לידים",
-   "version_code": 12,
-   "version_name": "1.6.1",
-   "apk_url": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.1/lead-manager-v1.6.1.apk",
-   "sha256": "419b8dee4a8a8682af2df4358dabfe136cfcebb547391cfa364a12c3cd761a21",
-   "size": 14911934,
+   "version_code": 13,
+   "version_name": "1.6.2",
+   "apk_url": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.2/lead-manager-v1.6.2.apk",
+   "sha256": "0d8fb95fc55c9ad7cb237f4ba86943d7732f1e9bce974a638c7a7509cd5d0efe",
+   "size": 14961086,
    "repo": "ariel6162/lead-manager-downloads",
-   "release_url": "https://github.com/ariel6162/lead-manager-downloads/releases/tag/v1.6.1",
-   "published_at": "2026-12-24T13:16:03Z",
-   "asset_key": "lead-manager-downloads/934623129/14911934"
+   "release_url": "https://github.com/ariel6162/lead-manager-downloads/releases/tag/v1.6.2",
+   "published_at": "2026-12-26T23:34:04Z",
+   "asset_key": "lead-manager-downloads/949211794/14961086"
   },
   {
    "id": "il.ariel.leadcatcher",
