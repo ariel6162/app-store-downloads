@@ -16,6 +16,19 @@
    "asset_key": "antigravity-controller-downloads/849519407/37363"
   },
   {
+   "id": "com.debatecast.app",
+   "name": "DebateCast",
+   "version_code": 9,
+   "version_name": "2.0.2",
+   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.2/debatecast-v2.0.2.apk",
+   "sha256": "d265624c797119b2e2c3e0f56cb809f170257188965ba8d172b3af8ad4db64e2",
+   "size": 76232589,
+   "repo": "ariel6162/muse-store-downloads",
+   "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/debatecast-v2.0.2",
+   "published_at": "2026-12-26T17:52:14Z",
+   "asset_key": "muse-store-downloads/947814513/76232589"
+  },
+  {
    "id": "com.ezralink.app",
    "name": "EzraLink",
    "version_code": 1,
@@ -135,15 +148,15 @@
   {
    "id": "com.vocallift.app",
    "name": "VocalLift",
-   "version_code": 1,
-   "version_name": "1.0.0",
-   "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.0.0/VocalLift-v1.0.0.apk",
-   "sha256": "c8f31cb132fca28bfb2f6457a379e0bea6ee0d88d5544e5c754b086d1697d320",
-   "size": 181472858,
+   "version_code": 2,
+   "version_name": "1.1.0",
+   "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.0/vocallift-v1.1.0.apk",
+   "sha256": "fc79ee90464c7e42f7ee20f34e93a51cd4ee02b09f33e0fe43f1105ffb51dfa9",
+   "size": 181522010,
    "repo": "ariel6162/vocallift-downloads",
-   "release_url": "https://github.com/ariel6162/vocallift-downloads/releases/tag/v1.0.0",
-   "published_at": "2026-12-23T16:51:36Z",
-   "asset_key": "vocallift-downloads/929227131/181472858"
+   "release_url": "https://github.com/ariel6162/vocallift-downloads/releases/tag/v1.1.0",
+   "published_at": "2026-12-26T15:43:02Z",
+   "asset_key": "vocallift-downloads/947224940/181522010"
   },
   {
    "id": "com.studiomic.app",
@@ -395,15 +408,15 @@
   {
    "id": "com.rashilive.app",
    "name": "רש״י חי",
-   "version_code": 3,
-   "version_name": "1.1.1",
-   "apk_url": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.1.1/RashiLive-v1.1.1.2.apk",
-   "sha256": "71843026ae933873358a5955254ef3edd5aff521d4bf688e5b99cb68b53e5c19",
-   "size": 10974481,
+   "version_code": 4,
+   "version_name": "1.2.0",
+   "apk_url": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.2.0/rashi-live-v1.2.0.apk",
+   "sha256": "b6e5371478307c264dc8b53e611a3e61d68c56ca23e35bba004b3fb8a61305df",
+   "size": 60717466,
    "repo": "ariel6162/rashi-live-downloads",
-   "release_url": "https://github.com/ariel6162/rashi-live-downloads/releases/tag/v1.1.1",
-   "published_at": "2026-12-23T21:00:02Z",
-   "asset_key": "rashi-live-downloads/930431642/10974481"
+   "release_url": "https://github.com/ariel6162/rashi-live-downloads/releases/tag/v1.2.0",
+   "published_at": "2026-12-26T15:35:24Z",
+   "asset_key": "rashi-live-downloads/947189994/60717466"
   },
   {
    "id": "il.ariel.letters",
