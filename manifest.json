@@ -18,15 +18,15 @@
   {
    "id": "com.debatecast.app",
    "name": "DebateCast",
-   "version_code": 9,
-   "version_name": "2.0.2",
-   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.2/debatecast-v2.0.2.apk",
-   "sha256": "d265624c797119b2e2c3e0f56cb809f170257188965ba8d172b3af8ad4db64e2",
-   "size": 76232589,
+   "version_code": 11,
+   "version_name": "2.0.4",
+   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.4/debatecast-v2.0.4.apk",
+   "sha256": "faa6559ecf38a39879cf2d8190185be8471ab65af662fc3b3d72d0a52b144c90",
+   "size": 76900421,
    "repo": "ariel6162/muse-store-downloads",
-   "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/debatecast-v2.0.2",
-   "published_at": "2026-12-26T17:52:14Z",
-   "asset_key": "muse-store-downloads/947814513/76232589"
+   "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/debatecast-v2.0.4",
+   "published_at": "2026-12-26T20:37:07Z",
+   "asset_key": "muse-store-downloads/948508232/76900421"
   },
   {
    "id": "com.ezralink.app",
