@@ -20,13 +20,13 @@
    "name": "DebateCast",
    "version_code": 11,
    "version_name": "2.0.4",
-   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.4/debatecast-v2.0.4.apk",
+   "apk_url": "https://github.com/ariel6162/debatecast-downloads/releases/download/v2.0.4/debatecast-v2.0.4.apk",
    "sha256": "faa6559ecf38a39879cf2d8190185be8471ab65af662fc3b3d72d0a52b144c90",
    "size": 76900421,
-   "repo": "ariel6162/muse-store-downloads",
-   "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/debatecast-v2.0.4",
-   "published_at": "2026-12-26T20:37:07Z",
-   "asset_key": "muse-store-downloads/948508232/76900421"
+   "repo": "ariel6162/debatecast-downloads",
+   "release_url": "https://github.com/ariel6162/debatecast-downloads/releases/tag/v2.0.4",
+   "published_at": "2026-12-27T12:04:09Z",
+   "asset_key": "debatecast-downloads/952030717/76900421"
   },
   {
    "id": "com.ezralink.app",
@@ -146,6 +146,19 @@
    "asset_key": "sulam-downloads/856376590/12737241"
   },
   {
+   "id": "com.ariel.templeeye",
+   "name": "Temple of the Eye",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v1.0.0/temple-of-the-eye-v1.0.0.apk",
+   "sha256": "92306f4bcaf5e77ccf0cce11cc105d2aefc04cb8a74a11faa1cff12c141cbd89",
+   "size": 787864,
+   "repo": "ariel6162/temple-of-the-eye-downloads",
+   "release_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/tag/v1.0.0",
+   "published_at": "2026-12-27T15:37:15Z",
+   "asset_key": "temple-of-the-eye-downloads/952991554/787864"
+  },
+  {
    "id": "com.vocallift.app",
    "name": "VocalLift",
    "version_code": 2,
@@ -200,15 +213,15 @@
   {
    "id": "com.ariel.musestore",
    "name": "החנות שלי",
-   "version_code": 1,
-   "version_name": "1.0.0",
-   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/v1.0.0/muse-store-v1.0.0.apk",
-   "sha256": "a095ab2622ecde6dbd07f9e260e44c3e0bf197f0a08cf1baa70194d1f6c45f73",
-   "size": 49989,
+   "version_code": 3,
+   "version_name": "1.2.0",
+   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/v1.2.0/muse-store-v1.2.0.apk",
+   "sha256": "a075758a7792fa46e051e3fcb23b5d11d39e6654e974669084ec32236f74fbd1",
+   "size": 87945,
    "repo": "ariel6162/muse-store-downloads",
-   "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/v1.0.0",
-   "published_at": "2026-12-25T08:08:16Z",
-   "asset_key": "muse-store-downloads/939394590/49989"
+   "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/v1.2.0",
+   "published_at": "2026-12-27T15:42:21Z",
+   "asset_key": "muse-store-downloads/953014062/87945"
   },
   {
    "id": "com.frontline1944.rts",
