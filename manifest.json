@@ -148,28 +148,28 @@
   {
    "id": "com.ariel.templeeye",
    "name": "Temple of the Eye",
-   "version_code": 1,
-   "version_name": "1.0.0",
-   "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v1.0.0/temple-of-the-eye-v1.0.0.apk",
-   "sha256": "92306f4bcaf5e77ccf0cce11cc105d2aefc04cb8a74a11faa1cff12c141cbd89",
-   "size": 787864,
+   "version_code": 5,
+   "version_name": "4.0.0",
+   "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v4.0.0/temple-of-the-eye-v4.0.0.apk",
+   "sha256": "ae41a525829419651972029824f115bc3fd284f24f9041f086d854dd44005e39",
+   "size": 3319808,
    "repo": "ariel6162/temple-of-the-eye-downloads",
-   "release_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/tag/v1.0.0",
-   "published_at": "2026-12-27T15:37:15Z",
-   "asset_key": "temple-of-the-eye-downloads/952991554/787864"
+   "release_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/tag/v4.0.0",
+   "published_at": "2026-12-27T21:25:25Z",
+   "asset_key": "temple-of-the-eye-downloads/954527390/3319808"
   },
   {
    "id": "com.vocallift.app",
    "name": "VocalLift",
-   "version_code": 2,
-   "version_name": "1.1.0",
-   "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.0/vocallift-v1.1.0.apk",
-   "sha256": "fc79ee90464c7e42f7ee20f34e93a51cd4ee02b09f33e0fe43f1105ffb51dfa9",
+   "version_code": 3,
+   "version_name": "1.1.1",
+   "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.1/vocallift-v1.1.1.apk",
+   "sha256": "9b26f479dcd9d93303c65b87dfb477e59ac646861f5122ba4fc4733dfbe72a09",
    "size": 181522010,
    "repo": "ariel6162/vocallift-downloads",
-   "release_url": "https://github.com/ariel6162/vocallift-downloads/releases/tag/v1.1.0",
-   "published_at": "2026-12-26T15:43:02Z",
-   "asset_key": "vocallift-downloads/947224940/181522010"
+   "release_url": "https://github.com/ariel6162/vocallift-downloads/releases/tag/v1.1.1",
+   "published_at": "2026-12-27T18:48:08Z",
+   "asset_key": "vocallift-downloads/953850298/181522010"
   },
   {
    "id": "com.studiomic.app",
@@ -304,15 +304,15 @@
   {
    "id": "com.leadmanager.app",
    "name": "מנהל לידים",
-   "version_code": 13,
-   "version_name": "1.6.2",
-   "apk_url": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.2/lead-manager-v1.6.2.apk",
-   "sha256": "0d8fb95fc55c9ad7cb237f4ba86943d7732f1e9bce974a638c7a7509cd5d0efe",
-   "size": 14961086,
+   "version_code": 14,
+   "version_name": "1.7.0",
+   "apk_url": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.7.0/lead-manager-v1.7.0.apk",
+   "sha256": "c494436d79873be06b6c9c78aa8d6ea797e017d0a7dd99041da0ab1754d1e12c",
+   "size": 14989957,
    "repo": "ariel6162/lead-manager-downloads",
-   "release_url": "https://github.com/ariel6162/lead-manager-downloads/releases/tag/v1.6.2",
-   "published_at": "2026-12-26T23:34:04Z",
-   "asset_key": "lead-manager-downloads/949211794/14961086"
+   "release_url": "https://github.com/ariel6162/lead-manager-downloads/releases/tag/v1.7.0",
+   "published_at": "2026-12-27T19:48:31Z",
+   "asset_key": "lead-manager-downloads/954111303/14989957"
   },
   {
    "id": "il.ariel.leadcatcher",
