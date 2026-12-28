@@ -18,28 +18,28 @@
   {
    "id": "com.debatecast.app",
    "name": "DebateCast",
-   "version_code": 11,
-   "version_name": "2.0.4",
-   "apk_url": "https://github.com/ariel6162/debatecast-downloads/releases/download/v2.0.4/debatecast-v2.0.4.apk",
-   "sha256": "faa6559ecf38a39879cf2d8190185be8471ab65af662fc3b3d72d0a52b144c90",
-   "size": 76900421,
+   "version_code": 12,
+   "version_name": "2.0.5",
+   "apk_url": "https://github.com/ariel6162/debatecast-downloads/releases/download/v2.0.5/debatecast-v2.0.5.apk",
+   "sha256": "8046c0a3f287537ce2c2f3bc1ba7b4b66e58c5d45ec29ff4feb6b6e558f24ac3",
+   "size": 77023301,
    "repo": "ariel6162/debatecast-downloads",
-   "release_url": "https://github.com/ariel6162/debatecast-downloads/releases/tag/v2.0.4",
-   "published_at": "2026-12-27T12:04:09Z",
-   "asset_key": "debatecast-downloads/952030717/76900421"
+   "release_url": "https://github.com/ariel6162/debatecast-downloads/releases/tag/v2.0.5",
+   "published_at": "2026-12-28T12:31:17Z",
+   "asset_key": "debatecast-downloads/958367301/77023301"
   },
   {
    "id": "com.empiresofages.rts",
    "name": "Empires of Ages",
-   "version_code": 7,
-   "version_name": "5.0.0",
-   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v5.0.0/empires-of-ages-v5.0.0.apk",
-   "sha256": "ac48232c790ad0293be098b72c1e7bf713b393f62f9c6ce4f694fbfd4d75eda2",
-   "size": 3701116,
+   "version_code": 8,
+   "version_name": "6.0.0",
+   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v6.0.0/empires-of-ages-v6.0.0.apk",
+   "sha256": "6eb7b85e9f857adbda7016a394ea598019d4ae0f2cd93cc8976df8d2bede951a",
+   "size": 3706408,
    "repo": "ariel6162/empires-of-ages-downloads",
-   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v5.0.0",
-   "published_at": "2026-12-28T06:35:01Z",
-   "asset_key": "empires-of-ages-downloads/956698701/3701116"
+   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v6.0.0",
+   "published_at": "2026-12-28T15:37:31Z",
+   "asset_key": "empires-of-ages-downloads/959307816/3706408"
   },
   {
    "id": "com.ezralink.app",
@@ -185,6 +185,19 @@
    "asset_key": "vocallift-downloads/953850298/181522010"
   },
   {
+   "id": "com.ariel.wishlist",
+   "name": "Wishlist",
+   "version_code": 6,
+   "version_name": "3.0.0",
+   "apk_url": "https://github.com/ariel6162/wishlist-downloads/releases/download/v3.0.0/wishlist-v3.0.0.apk",
+   "sha256": "a91507bf6787baaef5f5b2c1355d96f941c8b14da41fe5b3064f93a832a45308",
+   "size": 78501,
+   "repo": "ariel6162/wishlist-downloads",
+   "release_url": "https://github.com/ariel6162/wishlist-downloads/releases/tag/v3.0.0",
+   "published_at": "2026-12-28T12:04:54Z",
+   "asset_key": "wishlist-downloads/958232135/78501"
+  },
+  {
    "id": "com.akordim.app.debug",
    "name": "אקורדים",
    "version_code": 1,
@@ -209,19 +222,6 @@
    "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/v1.2.0",
    "published_at": "2026-12-27T15:42:21Z",
    "asset_key": "muse-store-downloads/953014062/87945"
-  },
-  {
-   "id": "com.ariel.wishlist",
-   "name": "ווישליסט",
-   "version_code": 3,
-   "version_name": "1.0.2",
-   "apk_url": "https://github.com/ariel6162/wishlist-downloads/releases/download/v1.0.2/wishlist-v1.0.2.apk",
-   "sha256": "e587d8330122f037cc1f0819a279253093597f461a9502ee1ca23f1b8eb10513",
-   "size": 49829,
-   "repo": "ariel6162/wishlist-downloads",
-   "release_url": "https://github.com/ariel6162/wishlist-downloads/releases/tag/v1.0.2",
-   "published_at": "2026-12-28T09:42:48Z",
-   "asset_key": "wishlist-downloads/957541356/49829"
   },
   {
    "id": "com.frontline1944.rts",
