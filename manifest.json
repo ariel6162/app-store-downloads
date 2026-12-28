@@ -148,15 +148,15 @@
   {
    "id": "com.ariel.templeeye",
    "name": "Temple of the Eye",
-   "version_code": 5,
-   "version_name": "4.0.0",
-   "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v4.0.0/temple-of-the-eye-v4.0.0.apk",
-   "sha256": "ae41a525829419651972029824f115bc3fd284f24f9041f086d854dd44005e39",
-   "size": 3319808,
+   "version_code": 6,
+   "version_name": "5.0.0",
+   "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v5.0.0/temple-of-the-eye-v5.0.0.apk",
+   "sha256": "fdf3ec8c2ad2d8543c703e4abcb70b2df84271e6dd1fe82d5473e54ddc770b6d",
+   "size": 11593941,
    "repo": "ariel6162/temple-of-the-eye-downloads",
-   "release_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/tag/v4.0.0",
-   "published_at": "2026-12-27T21:25:25Z",
-   "asset_key": "temple-of-the-eye-downloads/954527390/3319808"
+   "release_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/tag/v5.0.0",
+   "published_at": "2026-12-27T22:31:28Z",
+   "asset_key": "temple-of-the-eye-downloads/954798662/11593941"
   },
   {
    "id": "com.vocallift.app",
