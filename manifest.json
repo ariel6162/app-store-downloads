@@ -29,6 +29,19 @@
    "asset_key": "debatecast-downloads/952030717/76900421"
   },
   {
+   "id": "com.empiresofages.rts",
+   "name": "Empires of Ages",
+   "version_code": 7,
+   "version_name": "5.0.0",
+   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v5.0.0/empires-of-ages-v5.0.0.apk",
+   "sha256": "ac48232c790ad0293be098b72c1e7bf713b393f62f9c6ce4f694fbfd4d75eda2",
+   "size": 3701116,
+   "repo": "ariel6162/empires-of-ages-downloads",
+   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v5.0.0",
+   "published_at": "2026-12-28T06:35:01Z",
+   "asset_key": "empires-of-ages-downloads/956698701/3701116"
+  },
+  {
    "id": "com.ezralink.app",
    "name": "EzraLink",
    "version_code": 1,
@@ -172,32 +185,6 @@
    "asset_key": "vocallift-downloads/953850298/181522010"
   },
   {
-   "id": "com.studiomic.app",
-   "name": "אולפן בכיס",
-   "version_code": 10,
-   "version_name": "1.4",
-   "apk_url": "https://github.com/ariel6162/apk-releases/releases/download/studiomic-v10/StudioMic-vc10.apk",
-   "sha256": "fb79fdfcc3dbba6ff35e85f24c6c1ef12be65f5c7c8a0c68a5d474c1d881d775",
-   "size": 18147409,
-   "repo": "ariel6162/apk-releases",
-   "release_url": "https://github.com/ariel6162/apk-releases/releases/tag/studiomic-v10",
-   "published_at": "2026-11-23T15:37:23Z",
-   "asset_key": "apk-releases/783483848/18147409"
-  },
-  {
-   "id": "com.empiresofages.rts",
-   "name": "אימפריות הדורות",
-   "version_code": 4,
-   "version_name": "2.1.0",
-   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v2.1.0/empires-of-ages-v2.1.0.apk",
-   "sha256": "866ee102b1f753e750a53b3a300c787d5ac8a44ba88db22c38a181ccd38f8106",
-   "size": 3672616,
-   "repo": "ariel6162/empires-of-ages-downloads",
-   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v2.1.0",
-   "published_at": "2026-12-06T21:39:47Z",
-   "asset_key": "empires-of-ages-downloads/842665032/3672616"
-  },
-  {
    "id": "com.akordim.app.debug",
    "name": "אקורדים",
    "version_code": 1,
@@ -222,6 +209,19 @@
    "release_url": "https://github.com/ariel6162/muse-store-downloads/releases/tag/v1.2.0",
    "published_at": "2026-12-27T15:42:21Z",
    "asset_key": "muse-store-downloads/953014062/87945"
+  },
+  {
+   "id": "com.ariel.wishlist",
+   "name": "ווישליסט",
+   "version_code": 3,
+   "version_name": "1.0.2",
+   "apk_url": "https://github.com/ariel6162/wishlist-downloads/releases/download/v1.0.2/wishlist-v1.0.2.apk",
+   "sha256": "e587d8330122f037cc1f0819a279253093597f461a9502ee1ca23f1b8eb10513",
+   "size": 49829,
+   "repo": "ariel6162/wishlist-downloads",
+   "release_url": "https://github.com/ariel6162/wishlist-downloads/releases/tag/v1.0.2",
+   "published_at": "2026-12-28T09:42:48Z",
+   "asset_key": "wishlist-downloads/957541356/49829"
   },
   {
    "id": "com.frontline1944.rts",
@@ -430,19 +430,6 @@
    "release_url": "https://github.com/ariel6162/rashi-live-downloads/releases/tag/v1.2.0",
    "published_at": "2026-12-26T15:35:24Z",
    "asset_key": "rashi-live-downloads/947189994/60717466"
-  },
-  {
-   "id": "il.ariel.letters",
-   "name": "שביל האותיות",
-   "version_code": 21,
-   "version_name": "1.7.3",
-   "apk_url": "https://github.com/ariel6162/apk-releases/releases/download/letters-path-v1.7.3/LettersPath-v1.7.3-update.apk",
-   "sha256": "35ed705998d431966fabf80c646e48824b763290b4cad00270cce9aeed0910d9",
-   "size": 14892712,
-   "repo": "ariel6162/apk-releases",
-   "release_url": "https://github.com/ariel6162/apk-releases/releases/tag/letters-path-v1.7.3",
-   "published_at": "2026-12-21T13:49:26Z",
-   "asset_key": "apk-releases/916081894/14892712"
   },
   {
    "id": "com.shavehneshima.app",
