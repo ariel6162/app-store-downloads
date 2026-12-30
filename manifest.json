@@ -31,15 +31,15 @@
   {
    "id": "com.empiresofages.rts",
    "name": "Empires of Ages",
-   "version_code": 8,
-   "version_name": "6.0.0",
-   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v6.0.0/empires-of-ages-v6.0.0.apk",
-   "sha256": "6eb7b85e9f857adbda7016a394ea598019d4ae0f2cd93cc8976df8d2bede951a",
-   "size": 3706408,
+   "version_code": 9,
+   "version_name": "7.0.0",
+   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v7.0.0/empires-of-ages-v7.0.0.apk",
+   "sha256": "e786e66de96e99918ebe4b8634cf3ff703d214bb5110bd5b221cdb31ed23a937",
+   "size": 3715928,
    "repo": "ariel6162/empires-of-ages-downloads",
-   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v6.0.0",
-   "published_at": "2026-12-28T15:37:31Z",
-   "asset_key": "empires-of-ages-downloads/959307816/3706408"
+   "release_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/tag/v7.0.0",
+   "published_at": "2026-12-30T07:04:16Z",
+   "asset_key": "empires-of-ages-downloads/970038195/3715928"
   },
   {
    "id": "com.ezralink.app",
