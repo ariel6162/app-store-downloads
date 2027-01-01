@@ -380,6 +380,19 @@
    "asset_key": "masa-dos-downloads/918434897/13801803"
   },
   {
+   "id": "com.ariel.solardrift",
+   "name": "מרוץ השמש",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/solar-drift-downloads/releases/download/v1.0.0/solar-drift-v1.0.0.apk",
+   "sha256": "699468097cfff800026c73a3c0bf9e865dcd152b812eeb115dc5730dea057946",
+   "size": 41430,
+   "repo": "ariel6162/solar-drift-downloads",
+   "release_url": "https://github.com/ariel6162/solar-drift-downloads/releases/tag/v1.0.0",
+   "published_at": "2027-01-01T12:40:36Z",
+   "asset_key": "solar-drift-downloads/983688776/41430"
+  },
+  {
    "id": "com.ariel.rhythmtrainer",
    "name": "מתרגל קצב",
    "version_code": 1,
