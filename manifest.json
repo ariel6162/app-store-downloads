@@ -224,6 +224,19 @@
    "asset_key": "akordim-android-downloads/830633979/19001970"
   },
   {
+   "id": "com.ariel.evolutionowner",
+   "name": "הבעלים",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/evolution-owner-downloads/releases/download/v1.0.0/evolution-owner-v1.0.0.apk",
+   "sha256": "ec4cdf002d4529b0d3179ee7b1c7ce3faf2b4bf7a9d042cb5cf266d759807e97",
+   "size": 21877722,
+   "repo": "ariel6162/evolution-owner-downloads",
+   "release_url": "https://github.com/ariel6162/evolution-owner-downloads/releases/tag/v1.0.0",
+   "published_at": "2027-01-01T09:09:39Z",
+   "asset_key": "evolution-owner-downloads/982831499/21877722"
+  },
+  {
    "id": "com.ariel.musestore",
    "name": "החנות שלי",
    "version_code": 3,
@@ -274,6 +287,19 @@
    "release_url": "https://github.com/ariel6162/lead-catcher-downloads/releases/tag/v1.4.0",
    "published_at": "2026-12-08T04:54:39Z",
    "asset_key": "lead-catcher-downloads/848804391/2015273"
+  },
+  {
+   "id": "com.ariel.morphworld",
+   "name": "מורף",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/morph-world-downloads/releases/download/v1.0.0/morph-world-v1.0.0.apk",
+   "sha256": "23aa267f4acdea7e099f9a5ece5e90f0d1b00d7b15418a63fb511aaf3edb8c8b",
+   "size": 103098,
+   "repo": "ariel6162/morph-world-downloads",
+   "release_url": "https://github.com/ariel6162/morph-world-downloads/releases/tag/v1.0.0",
+   "published_at": "2027-01-01T08:43:45Z",
+   "asset_key": "morph-world-downloads/982739270/103098"
   },
   {
    "id": "il.kitov.stockcalc",
